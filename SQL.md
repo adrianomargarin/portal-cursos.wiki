@@ -53,15 +53,6 @@ SET time_zone = "+00:00";
 /*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
 /*!40101 SET NAMES utf8 */;
 
---
--- Base de Dados: `mlignoat_trabalhofinal`
---
-
--- --------------------------------------------------------
-
---
--- Estrutura da tabela `Course`
---
 
 CREATE TABLE IF NOT EXISTS `Course` (
   `id` int(255) NOT NULL AUTO_INCREMENT,
